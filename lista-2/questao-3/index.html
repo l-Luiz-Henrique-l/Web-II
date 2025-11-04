@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supermercado JS</title>
+  <script src="script.js" defer></script>
+  <style>
+    #imagemPromocao {
+      display: none;
+      width: 100px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Supermercado JS</h1>
+
+  <label>Produto:</label><br>
+  <input type="text" id="item" placeholder="Ex: Bandagem"><br><br>
+
+  <label>Preço (R$):</label><br>
+  <input type="number" id="preco" placeholder="Ex: 5"><br><br>
+
+  <button id="calcular">Calcular Promoção</button>
+
+  <img id="imagemPromocao" alt="Imagem da promoção">
+  <h2 id="mensagemPromocao"></h2>
+  <p id="resultado"></p>
+</body>
+</html>
